@@ -1,11 +1,10 @@
 <p align="center"> 
   <img src="https://capsule-render.vercel.app/api?text=7ragile&animation=fadeIn&type=waving&color=gradient&height=100"/> 
 </p>
- <img height="50" src=""/>
 </a>
 
 <p align="center">
-  <img height="250" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExaWYxdW9iNXlsZHN0Z2M5c2IzMzdtZ250dmszemZ6bHRkOHc3YXpzNSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/su2MUVi7oilLgO71V0/giphy.gif" alt="Naruto GIF" />
+  <img height="450" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExaWYxdW9iNXlsZHN0Z2M5c2IzMzdtZ250dmszemZ6bHRkOHc3YXpzNSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/su2MUVi7oilLgO71V0/giphy.gif" alt="Naruto GIF" />
 </p>
 
 <!--
