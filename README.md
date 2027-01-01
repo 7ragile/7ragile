@@ -1,7 +1,8 @@
 <p align="center"> 
   <img src="https://capsule-render.vercel.app/api?text=7ragile&animation=fadeIn&type=waving&color=gradient&height=100"/> 
 </p>
-![W3 Schools](https://img.shields.io/badge/W3%20Schools-%2304AA6D.svg?style=for-the-badge&logo=w3schools&logoColor=white)
+ <img height="50" src="https://giphy.com/gifs/anime-kishimoto-masashi-su2MUVi7oilLgO71V0"/>
+</a>
 <!--
 **7ragile/7ragile** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
