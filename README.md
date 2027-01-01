@@ -4,7 +4,7 @@
 </a>
 
 <p align="center">
-  <img height="100" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExaWYxdW9iNXlsZHN0Z2M5c2IzMzdtZ250dmszemZ6bHRkOHc3YXpzNSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/su2MUVi7oilLgO71V0/giphy.gif" alt="Naruto GIF" />
+  <img height="1000" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExaWYxdW9iNXlsZHN0Z2M5c2IzMzdtZ250dmszemZ6bHRkOHc3YXpzNSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/su2MUVi7oilLgO71V0/giphy.gif" alt="Naruto GIF" />
 </p>
 
 <!--
