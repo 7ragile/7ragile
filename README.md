@@ -1,5 +1,5 @@
 <p align="center"> 
-  <img src="https://capsule-render.vercel.app/api?text=7ragile&animation=fadeIn&type=waving&color=gradient&height=100"/> 
+  <img src="https://capsule-render.vercel.app/api?text=7ragile&animation=fadeIn&type=pulse&color=gradient&height=100"/> 
 </p>
 </a>
 
