@@ -1,7 +1,4 @@
-<p align="center"> 
-  <img src="https://capsule-render.vercel.app/api?text=7ragile&animation=fadeIn&type=pulse&color=gradient&height=100"/> 
-</p>
-</a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7F7F7&background=000000&width=435&lines=7ragile" alt="Typing SVG" /></a>
 
 <p align="center">
   <img height="1000" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExaWYxdW9iNXlsZHN0Z2M5c2IzMzdtZ250dmszemZ6bHRkOHc3YXpzNSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/su2MUVi7oilLgO71V0/giphy.gif" alt="Naruto GIF" />
