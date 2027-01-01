@@ -5,8 +5,7 @@
 </a>
 
 <p align="center">
-  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExaDc0aWt3OGhsM2Viend1YmlseXZuM2doZGI5c3B0OWxvNHIxa2hzdSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/su2MUVi7oilLgO71V0/giphy.gif
-" alt="Naruto Shippuden GIF" width="450" />
+  <img height="250" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExaWYxdW9iNXlsZHN0Z2M5c2IzMzdtZ250dmszemZ6bHRkOHc3YXpzNSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/su2MUVi7oilLgO71V0/giphy.gif" alt="Naruto GIF" />
 </p>
 
 <!--
