@@ -1,7 +1,7 @@
 
 
 <p align="center">
-  <img height="1000" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExMnpqdW45Zmx3NXQ5cmxja2s2aXZ1aHpqYnB0aHJqaDZtMmowcG93NSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/YHx48QSvcEFlC/giphy.gif"  />
+  <img height="340" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExMnpqdW45Zmx3NXQ5cmxja2s2aXZ1aHpqYnB0aHJqaDZtMmowcG93NSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/YHx48QSvcEFlC/giphy.gif"  />
 </p>
 
 <!--
