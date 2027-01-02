@@ -1,7 +1,7 @@
 
 
 <p align="center">
-  <img width="100%" height="280" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExMnpqdW45Zmx3NXQ5cmxja2s2aXZ1aHpqYnB0aHJqaDZtMmowcG93NSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/YHx48QSvcEFlC/giphy.gif" />
+  <img width="100%" height="180" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExMnpqdW45Zmx3NXQ5cmxja2s2aXZ1aHpqYnB0aHJqaDZtMmowcG93NSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/YHx48QSvcEFlC/giphy.gif" />
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7F7F7&background=000000&width=435&lines=7ragile" alt="Typing SVG" /></a>
 </p>
 
