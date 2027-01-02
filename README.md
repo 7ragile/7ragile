@@ -2,7 +2,13 @@
 
 <p align="center">
   <img width="100%" height="280" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExMnpqdW45Zmx3NXQ5cmxja2s2aXZ1aHpqYnB0aHJqaDZtMmowcG93NSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/YHx48QSvcEFlC/giphy.gif" />
-  
+  <p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://demolab.com" alt="Typing SVG" />
+  </a>
+  <img width="100%" height="280" src="https://giphy.com" />
+</p>
+
 </p>
 
 
